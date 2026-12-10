@@ -1,0 +1,18 @@
+Option 1 Confirmation Summary (-150 C | +25 C | +200 C)
+License: Apache-2.0 | Baseline: DOSSIER-TR-EDEV-002 (SmCo + Si3N4)
+Author: Abhishek Singh (ORCID: 0009-0004-6913-096X) | AI Support: Google Gemini
+
+[WS2-Matrix (Low-Shear Vacuum)]
+  -150C: margin=1.32, mu=0.088, breach=0.0%
+  +25C: margin=0.98, mu=0.071, breach=0.0%
+  +200C: margin=0.79, mu=0.081, breach=0.0%
+
+[MoS2-Matrix (Classic Lamellar)]
+  -150C: margin=1.42, mu=0.113, breach=0.0%
+  +25C: margin=0.98, mu=0.091, breach=0.0%
+  +200C: margin=0.69, mu=0.104, breach=0.0%
+
+[hBN-Matrix (High-T / Insulating)]
+  -150C: margin=1.19, mu=0.176, breach=0.0%
+  +25C: margin=0.98, mu=0.141, breach=0.0%
+  +200C: margin=0.85, mu=0.162, breach=0.0%
