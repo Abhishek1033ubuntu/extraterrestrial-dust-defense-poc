@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Extraterrestrial Dust Defense POC: Purely Defensive Regolith Mitigation & Airlock Chamber Cleanup Simulation Suite"
+message: "If you reference this research proof-of-concept simulation suite, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+version: 1.0.0
+date-released: "2026-12-10"
+license: Apache-2.0
+repository-code: "https://github.com/Abhishek1033ubuntu/extraterrestrial-dust-defense-poc"
+abstract: >-
+  Research-based proof-of-concept (POC) simulation suite modeling a purely defensive
+  extraterrestrial regolith dust-mitigation architecture across -150 C to +200 C
+  (DOSSIER-TR-EDEV-002 baseline context: Si3N4 barrier + axial SmCo magnetic coupling).
+  Integrates a smooth low-snag visitor shroud and folded trap hem (0 W passive defense),
+  visor-priority low-duty burst sweeps (99.6% suit field energy reduction while accepting
+  a ~20% stubborn sub-20 um residue floor), an anchored stretchable dry-lubricant rod
+  collar (MoS2 + hBN / WS2 matrix, zero wet grease), and pressurized airlock/cleaning
+  chamber cleanup via staggered brushing, pulsed charging, angled air jets, recessed
+  floor drainage, and floor-connected static charge neutralization (P6 / P3).
+  Developed with collaborative AI support from Google Gemini (Team Gemini AI support).
+keywords:
+  - lunar-dust-mitigation
+  - regolith-defense
+  - research-poc
+  - dry-lubrication
+  - electrostatic-dust-mitigation
+  - airlock-cleaning-chamber
+  - samarium-cobalt
+  - silicon-nitride
+  - thermal-envelope
+  - scientific-computing
+contributors:
+  - name: "Google Gemini (Team Gemini AI support)"
+    role: "AI Collaborative Support"
