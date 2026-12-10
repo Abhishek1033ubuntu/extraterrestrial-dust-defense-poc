@@ -1,0 +1,7 @@
+Permutation,Description,Captured_in_Drain_%,Remaining_Residue_%,Re_Deposit_Events_%,Wear_Index,Penalty_Score
+P6_Staggered_Sequence,Staggered brush/pulse -> jet/drain -> floor neutralize,99.9,0.2,5.2,0.2,7.25
+P5_Full_Combined,Jet + drain + pulse + floor neutralizer + brush,99.3,0.7,12.1,0.28,12.5
+P3_Pulse_Floor_Neutralizer,Jet + drain + pulsed charge + floor neutralizer,90.0,10.0,10.4,0.0,14.12
+P2_Pulsed_Charge,Jet + drain + pulsed charge,87.7,12.3,24.1,0.0,21.92
+P4_Rotating_Brush_Only,Jet + drain + rotating brush scrubber,96.5,3.5,38.2,0.28,25.76
+P1_Jet_Drain_Only,Angled jet + floor drain only,75.3,24.7,30.4,0.0,36.83
