@@ -80,3 +80,39 @@ Extraterrestrial regolith in vacuum or low-pressure environments behaves as a sh
 
 * **Author:** Abhishek Singh — ORCID: `0009-0004-6913-096X` (`https://orcid.org/0009-0004-6913-096X`) | GitHub: `https://github.com/Abhishek1033ubuntu`
 * **AI Collaboration Support:** Developed with **Google Gemini** (`Team Gemini AI support`) for simulation structuring, iterative analysis, and technical documentation formatting.
+
+---
+
+## 5 Repository Structure
+
+```
+extraterrestrial-dust-defense-poc/
+├── README.md
+├── LICENSE
+├── References.md
+├── CITATION.cff
+├── docs/
+│   ├── 01_defensive_system_overview.md
+│   ├── 02_collar_dry_lubricant_and_barrier.md
+│   ├── 03_shroud_visor_bursts_and_chamber_p6.md
+│   └── diagrams/
+│       └── defensive-architecture-diagram.png
+├── simulations/
+│   ├── iter01_dry_lubricant_collar.py
+│   ├── iter02_visor_burst_energy_and_residue.py
+│   └── iter03_chamber_permutations_p1_p6.py
+└── outputs/
+    ├── iter01_collar_summary.txt
+    ├── iter02_visor_burst_summary.txt
+    └── iter03_chamber_p1_p6_results.csv
+```
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
+
