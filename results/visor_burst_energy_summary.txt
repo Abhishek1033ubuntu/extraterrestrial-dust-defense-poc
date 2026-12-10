@@ -1,0 +1,8 @@
+Walk-to-Chamber Suit Power & Visor Burst Summary
+License: Apache-2.0 | Baseline: DOSSIER-TR-EDEV-002 (SmCo + Si3N4)
+Author: Abhishek Singh (ORCID: 0009-0004-6913-096X) | AI Support: Google Gemini
+
+Continuous Full-Area Suit Energy : 36.01 Wh (avg 18.00 W)
+Visor-Priority Burst Suit Energy : 0.13 Wh (avg 0.06 W)
+Suit Field Energy Saved          : 99.6% (104 s active / 1.44% duty)
+In-Chamber Filter Capture (of ~20% residue): 88.3% captured | 11.7% residual/re-deposited
