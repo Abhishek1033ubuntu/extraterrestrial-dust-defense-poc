@@ -6,7 +6,8 @@
 [![Baseline Dossier](https://img.shields.io/badge/Dossier-DOSSIER--TR--EDEV--002-informational)](#)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-brightgreen)](https://orcid.org/0009-0004-6913-096X)
 [![GitHub](https://img.shields.io/badge/GitHub-Abhishek1033ubuntu-black)](https://github.com/Abhishek1033ubuntu)
-[![Collaboration](https://img.shields.io/badge/AI%20Collaboration-Team%20Gemini-purple)](#collaboration--attribution)
+[![Collaboration](https://img.shields.io/badge/AI%20Collaboration-Team%20Gemini-purple)](#collaboration--attribution)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25062533-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25062533)  
 
 > **Important Scope Notice:** This repository contains **research-based, simulated proof-of-concept (POC) technological IP artifacts**—not production flight software. All design concepts are **strictly defensive** (zero attacking or offensive tooling, no external commercial benchmarking) and tied to baseline context **`DOSSIER-TR-EDEV-002`** (`SmCo` + `Si3N4` across **-150°C to +200°C**).
 
